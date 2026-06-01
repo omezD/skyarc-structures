@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKYARC Structures | Building Bridges. Reaching Skies.</title>
+    <meta
+      name="description"
+      content="A modern construction portfolio for SKYARC Structures with scroll-driven 3D project animation, services, process, and booking."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="sequenceCanvas" aria-label="SKYARC Structures 3D construction animation"></canvas>
+
+    <div class="background-scrim"></div>
+    <div id="loader" class="loader-shell">
+      <div class="loader-card">
+        <img src="./assets/logo.jpg" alt="SKYARC Structures logo" class="h-16 w-auto rounded bg-white/95 p-2" />
+        <div>
+          <p class="text-xs uppercase tracking-[0.32em] text-orange-300">Preparing experience</p>
+          <p id="loadText" class="mt-2 text-lg font-semibold text-white">Loading frames 0%</p>
+        </div>
+        <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-white/15">
+          <div id="loadBar" class="h-full w-0 bg-orange-400 transition-all duration-300"></div>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a href="#home" class="flex items-center gap-3" aria-label="SKYARC Structures home">
+        <img src="./assets/logo.jpg" alt="SKYARC Structures" class="h-12 w-auto rounded bg-white p-1 shadow-sm" />
+        <span class="hidden text-sm font-black uppercase tracking-[0.22em] text-white sm:inline">SKYARC</span>
+      </a>
+      <nav class="hidden items-center gap-1 rounded-full border border-white/15 bg-slate-950/45 p-1 text-sm font-semibold text-white/82 backdrop-blur-xl md:flex">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Book Consultation</a>
+      </nav>
+      <a href="#contact" class="nav-cta">Book</a>
+    </header>
+
+    <main class="relative z-[2]">
+      <section id="home" class="section min-h-screen items-center pt-28">
+        <div class="content-panel max-w-3xl">
+          <p class="eyebrow">Building Bridges. Reaching Skies.</p>
+          <h1 class="mt-5 text-5xl font-black leading-[0.96] text-white sm:text-7xl lg:text-8xl">
+            SKYARC Structures
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-white/82 sm:text-xl">
+            Precision-led construction, resilient structures, and refined project delivery for commercial,
+            residential, and infrastructure ambitions.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#projects" class="primary-btn">Explore Our Projects</a>
+            <a href="#about" class="secondary-btn">Who We Are</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="grid gap-6 lg:grid-cols-[1fr_0.82fr] lg:items-end">
+          <div class="content-panel">
+            <p class="eyebrow">Who We Are</p>
+            <h2 class="section-title">Engineered with patience, built with pride.</h2>
+            <p class="section-copy">
+              SKYARC Structures blends field-tested construction knowledge with modern planning, transparent
+              communication, and detail-focused execution. Our mission is to turn ambitious sites into enduring
+              places that serve people safely and beautifully.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div><strong data-count="130">0</strong><span>Projects Completed</span></div>
+            <div><strong data-count="96">0</strong><span>Happy Clients</span></div>
+            <div><strong data-count="12">0</strong><span>Years Active</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="content-panel">
+          <p class="eyebrow">What We Do</p>
+          <h2 class="section-title">Construction services for demanding timelines and lasting value.</h2>
+          <div class="service-grid">
+            <article>
+              <span>01</span>
+              <h3>Commercial Construction</h3>
+              <p>Workplaces, retail shells, mixed-use spaces, and institutional facilities built for scale.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Residential Design</h3>
+              <p>Elegant homes and apartment developments planned around comfort, structure, and finish.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Project Management</h3>
+              <p>Budget control, vendor coordination, reporting, and site rhythm from kickoff to closeout.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Infrastructure</h3>
+              <p>Roads, bridges, utility works, and civic structures with disciplined engineering oversight.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="content-panel">
+          <p class="eyebrow">Our Portfolio</p>
+          <h2 class="section-title">Recent work shaped by structure, light, and purpose.</h2>
+          <div class="project-grid">
+            <article>
+              <div class="project-visual bg-[linear-gradient(135deg,#0f4c75,#f68b1f)]"></div>
+              <h3>Skyline Business Atrium</h3>
+              <p>Premium commercial core with long-span roofing and polished public circulation.</p>
+            </article>
+            <article>
+              <div class="project-visual bg-[linear-gradient(135deg,#17324d,#d9e2ec)]"></div>
+              <h3>Arc Residences</h3>
+              <p>Residential tower delivery with efficient floor plates and warm material detailing.</p>
+            </article>
+            <article>
+              <div class="project-visual bg-[linear-gradient(135deg,#f68b1f,#17324d)]"></div>
+              <h3>North Link Bridgeworks</h3>
+              <p>Infrastructure coordination, structural sequencing, and handover documentation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <div class="content-panel">
+          <p class="eyebrow">How to Book</p>
+          <h2 class="section-title">A clear path from first call to final handover.</h2>
+          <div class="timeline">
+            <div><b>Consultation</b><span>We understand your site, goals, budget, and delivery priorities.</span></div>
+            <div><b>Design</b><span>Concepts, drawings, estimates, and execution strategy are aligned.</span></div>
+            <div><b>Construction</b><span>Teams mobilize with quality checks, progress updates, and site control.</span></div>
+            <div><b>Handover</b><span>Final inspection, documentation, and support close the project cleanly.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section min-h-screen bg-slate-950/95">
+        <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div>
+            <p class="eyebrow text-orange-300">Contact & Appointment</p>
+            <h2 class="section-title text-white">Ready to build with SKYARC Structures?</h2>
+            <p class="section-copy text-white/70">
+              Share a few details and our consultation team will help shape your next step.
+            </p>
+            <div class="mt-8 space-y-3 text-white/75">
+              <p><strong class="text-white">Address:</strong> SKYARC Structures Studio, Your City</p>
+              <p><strong class="text-white">Phone:</strong> 9593460408</p>
+              <p><strong class="text-white">Social:</strong> LinkedIn · Instagram · Facebook</p>
+            </div>
+          </div>
+          <form id="bookingForm" class="booking-form">
+            <label>Name<input name="name" type="text" placeholder="Your name" required /></label>
+            <label>Email<input name="email" type="email" placeholder="you@example.com" required /></label>
+            <label>
+              Project Type
+              <select name="projectType" required>
+                <option value="">Select a service</option>
+                <option>Commercial Construction</option>
+                <option>Residential Design</option>
+                <option>Project Management</option>
+                <option>Infrastructure</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="5" placeholder="Tell us about the site, scope, and timeline"></textarea></label>
+            <button type="submit" class="primary-btn w-full justify-center">Request Consultation</button>
+            <p id="formStatus" class="min-h-6 text-sm font-semibold text-orange-200"></p>
+          </form>
+        </div>
+        <footer class="mt-20 border-t border-white/10 pt-6 text-sm text-white/55">
+          &copy; <span id="year"></span> SKYARC Structures. Building Bridges. Reaching Skies.
+        </footer>
+      </section>
+    </main>
+
+    <div id="confirmationModal" class="modal-shell" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button id="closeModal" type="button" class="modal-close" aria-label="Close confirmation">x</button>
+        <p class="eyebrow text-orange-300">Appointment Request Sent</p>
+        <h2 id="modalTitle" class="mt-3 text-3xl font-black leading-tight text-white">Appointment request sent.</h2>
+        <dl id="modalDetails" class="modal-details"></dl>
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          <a id="sendWhatsapp" class="primary-btn justify-center" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+          <button id="doneModal" type="button" class="secondary-btn justify-center">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
